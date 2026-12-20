@@ -4,8 +4,6 @@
 
 Caraga State University, College of Computing and Information Sciences
 
-1st Semester, 2026–2027
-
 **Members:** Grace V. Dailo, Jhon Paul P. Duro
 
 **Project option:** Option 2 – Dataset from the class Google Sheet
