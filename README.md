@@ -8,7 +8,7 @@ Caraga State University, College of Computing and Information Sciences
 
 **Project option:** Option 2 – Dataset from the class Google Sheet
 
-**Video presentation:** link
+**Video presentation:** (https://www.youtube.com/watch?v=M4e3oIRTUjI)
 
 ---
 
